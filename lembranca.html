@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tela Casal Apaixonado</title>
+    <link rel="stylesheet" href="styles/lembrancas.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="spotify-player">Player Spotify (Placeholder)</div>
+
+      <div class="carousel" aria-label="Carrossel de imagens">
+        <button class="carousel-btn prev" aria-label="Imagem anterior">
+          &#10094;
+        </button>
+
+        <div class="carousel-track-container">
+          <ul class="carousel-track">
+            <li class="carousel-slide current-slide">
+              <img src="https://placekitten.com/200/150" alt="Imagem 1" />
+            </li>
+            <li class="carousel-slide">
+              <img src="https://placekitten.com/201/150" alt="Imagem 2" />
+            </li>
+            <li class="carousel-slide">
+              <img src="https://placekitten.com/202/150" alt="Imagem 3" />
+            </li>
+            <li class="carousel-slide">
+              <img src="https://placekitten.com/203/150" alt="Imagem 4" />
+            </li>
+            <li class="carousel-slide">
+              <img src="https://placekitten.com/204/150" alt="Imagem 5" />
+            </li>
+          </ul>
+        </div>
+
+        <button class="carousel-btn next" aria-label="Próxima imagem">
+          &#10095;
+        </button>
+      </div>
+
+      <h2 class="countdown-title">
+        Eu sou completamente apaixonado por você há:
+      </h2>
+
+      <div class="countdown-box" aria-label="Contador do tempo do casal">
+        <div class="countdown-item">
+          <span id="months">00</span>
+          <small>Meses</small>
+        </div>
+        <div class="countdown-item">
+          <span id="days">00</span>
+          <small>Dias</small>
+        </div>
+        <div class="countdown-item">
+          <span id="hours">00</span>
+          <small>Horas</small>
+        </div>
+        <div class="countdown-item">
+          <span id="minutes">00</span>
+          <small>Minutos</small>
+        </div>
+        <div class="countdown-item">
+          <span id="seconds">00</span>
+          <small>Segundos</small>
+        </div>
+      </div>
+
+      <p class="love-text">
+        Desde que te conheci, meu mundo mudou completamente. Cada momento ao seu
+        lado é um presente precioso que guardo no coração. Somos dois corações
+        batendo em sintonia, vivendo uma história escrita pelas nossas almas.
+      </p>
+    </div>
+
+    <div class="hearts-container" aria-hidden="true"></div>
+
+    <script src="script/script.js"></script>
+  </body>
+</html>
