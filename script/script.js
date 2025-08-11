@@ -54,11 +54,23 @@ function createHeart() {
 // Cria um coração a cada 400ms
 setInterval(createHeart, 400);
 
-const startDate = new Date('2023-01-01T00:00:00');
+// Tenta pegar a data inicial do localStorage
+let startDateStr = localStorage.getItem('startDate');
+let startDate;
+
+if (startDateStr) {
+  // Se já tem data salva, usa ela
+  startDate = new Date(startDateStr);
+} else {
+  // Se não tem, define como agora menos 18 dias e salva
+  const now = new Date();
+  startDate = new Date(now.getTime() - 18 * 24 * 60 * 60 * 1000);
+  localStorage.setItem('startDate', startDate.toISOString());
+}
 
 function updateCountdown() {
-  const now = new Date();
-  let diff = now - startDate;
+  const current = new Date();
+  let diff = current - startDate;
 
   const seconds = Math.floor(diff / 1000) % 60;
   const minutes = Math.floor(diff / (1000 * 60)) % 60;
@@ -72,6 +84,10 @@ function updateCountdown() {
   document.getElementById('days').textContent = days.toString().padStart(2, '0');
   document.getElementById('months').textContent = months.toString().padStart(2, '0');
 }
+
+setInterval(updateCountdown, 1000);
+updateCountdown();
+
 
 setInterval(updateCountdown, 1000);
 updateCountdown();

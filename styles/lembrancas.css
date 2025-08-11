@@ -26,17 +26,23 @@ html {
 
 /* Player Spotify */
 .spotify-player {
-  margin-bottom: 40px;
-  background: #222;
+  width: 100%;
+  max-width: 400px; /* ou outro valor desejado */
+  height: 152px;    /* altura padrão do player */
+  margin-bottom: 25px;
   border-radius: 12px;
-  height: 80px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #ccc;
-  font-style: italic;
-  font-size: 1.1rem;
+  overflow: hidden;
 }
+
+/* Deixe o iframe ocupar tudo */
+.spotify-player iframe {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  border: none;
+  display: block;
+}
+
 
 /* Carrossel básico */
 .carousel {
@@ -211,11 +217,24 @@ h2.countdown-title {
     padding: 0 10px;
   }
 
-  .spotify-player {
-    height: 60px;
-    font-size: 0.95rem;
-    margin-bottom: 25px;
-  }
+.spotify-player {
+  width: 100%;
+  max-width: 400px; /* ou outro valor desejado */
+  height: 152px;    /* altura padrão do player */
+  margin-bottom: 25px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Deixe o iframe ocupar tudo */
+.spotify-player iframe {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  border: none;
+  display: block;
+}
+
 
   .carousel img {
     height: 100px;
