@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eternal Love | Nossa História</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/historia.css">
+</head>
+<body>
+  <!-- Canvas para partículas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <main class="container">
+
+    <!-- Player de Música -->
+    <section class="glass-panel spotify-section fade-in">
+      <h2 class="section-title">Nossa Trilha Sonora</h2>
+      <div class="spotify-player">
+        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/1DLKuppSYytOuxhtI6KBGu?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <!-- Carrossel -->
+    <section class="carousel-section fade-in">
+      <div class="carousel glass-panel">
+        <button class="carousel-btn prev" aria-label="Anterior">&#10094;</button>
+        <div class="carousel-track-container">
+          <ul class="carousel-track">
+            <li class="carousel-slide"><img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=800&auto=format&fit=crop" alt="Momento 1"></li>
+            <li class="carousel-slide"><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=800&auto=format&fit=crop" alt="Momento 2"></li>
+            <li class="carousel-slide"><img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=800&auto=format&fit=crop" alt="Momento 3"></li>
+            <!-- Substitua os links acima pelas suas imagens locais -->
+          </ul>
+        </div>
+        <button class="carousel-btn next" aria-label="Próxima">&#10095;</button>
+      </div>
+    </section>
+
+    <!-- Contador -->
+    <section class="countdown-section fade-in">
+      <h2 class="section-title">Completamente apaixonado por você há:</h2>
+      <div class="countdown-box glass-panel">
+        <div class="countdown-item">
+          <span id="months" class="glow-text">00</span>
+          <small>Meses</small>
+        </div>
+        <div class="countdown-item">
+          <span id="days" class="glow-text">00</span>
+          <small>Dias</small>
+        </div>
+        <div class="countdown-item">
+          <span id="hours" class="glow-text">00</span>
+          <small>Horas</small>
+        </div>
+        <div class="countdown-item">
+          <span id="minutes" class="glow-text">00</span>
+          <small>Min</small>
+        </div>
+        <div class="countdown-item">
+          <span id="seconds" class="glow-text">00</span>
+          <small>Seg</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carta -->
+    <section class="letter-section glass-panel fade-in">
+      <h2 class="section-title">Minhas Palavras Para Você</h2>
+      <div class="letter-content">
+        <p>Desde que te conheci, meu mundo mudou completamente. Cada momento ao seu lado é um presente precioso que guardo no coração. Somos dois corações batendo em sintonia, vivendo uma história escrita pelas nossas almas.</p>
+
+        <p>Cada momento ao seu lado é um presente precioso que guardo no coração. Você é uma mulher incrível, única, cuja história me fascina profundamente. Toda a jornada que você viveu, com suas conquistas, desafios e sonhos, fez de você essa pessoa maravilhosa que tanto admiro hoje.</p>
+
+        <p>Sua força, sua luz e seu jeito especial transformam tudo ao seu redor. Eu me sinto privilegiado por fazer parte da sua vida e por poder caminhar contigo em cada passo, em cada desafio e em cada alegria. Sempre estarei aqui para você — para tudo, sem exceção.</p>
+
+        <p>E quando a tristeza bater, quero que saiba que pode vir aqui, abrir esse pequeno site, ler aquilo que escrevi pensando em você, e lembrar o quanto é amada e essencial para mim. Nada me importa mais do que o seu bem-estar e a sua felicidade.</p>
+
+        <p class="final-quote">Você é o meu tudo, meu presente e meu futuro. O que sinto por você é infinito e verdadeiro.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
